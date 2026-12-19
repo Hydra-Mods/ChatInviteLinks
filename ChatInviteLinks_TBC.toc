@@ -1,0 +1,8 @@
+## Interface: 20506
+## Author: Hydra
+## Version: 1.89
+## Title: Chat Invite Links
+## Notes: Create clickable invite links in chat
+## SavedVariables: ChatInviteLinksDB
+
+ChatInviteLinks.lua
